@@ -1,6 +1,6 @@
 ### Privacy Policy
 
-Updated on: February 10, 2024
+Updated on: February 12, 2024
 
 Introduction
 This overview addresses how Arailym Kamerdin ("we", "the team") manages user data in our suite of mobile applications ("apps", "games") on platforms like Google Play and Apple AppStore.
